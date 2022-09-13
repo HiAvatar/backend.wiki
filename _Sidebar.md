@@ -2,7 +2,7 @@
 
 ## 2. 회고록
 
-### 9/6 ~ 9/8
-+ [9/6 (화)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-6%EC%9D%BC-(%ED%99%94))
-+ [9/7 (수)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-7%EC%9D%BC-(%EC%88%98))
-+ [9/8 (목)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-8%EC%9D%BC-(%EB%AA%A9))
+### 9/13 ~ 9/16
++ [9/13 (화)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-6%EC%9D%BC-(%ED%99%94))
++ [9/14 (수)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-7%EC%9D%BC-(%EC%88%98))
++ [9/15 (목)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-8%EC%9D%BC-(%EB%AA%A9))
