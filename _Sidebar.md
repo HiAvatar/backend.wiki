@@ -1,6 +1,7 @@
-## 1. [Home](https://github.com/HiAvatar/backend/wiki)
+## 1️⃣ &nbsp; [Go Home](https://github.com/HiAvatar/backend/wiki)
+<br>
 
-## 2. 회고록
+## 2️⃣ &nbsp; 회고록
 
 ### 9/13 ~ 9/16
 + [9/13 (화)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-13%EC%9D%BC-(%ED%99%94))
@@ -14,3 +15,8 @@
 + [9/21 (수)](#)
 + [9/22 (목)](#)
 + [9/23 (금)](#)
+
+<br>
+
+## 3️⃣ &nbsp; 기타사항
++ [팀 컨벤션](#)
