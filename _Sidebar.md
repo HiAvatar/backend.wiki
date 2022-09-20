@@ -11,10 +11,10 @@
 
 ### 9/19 ~ 9/23
 + [9/19 (월)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-19%EC%9D%BC-(%EC%9B%94))
-+ [9/20 (화)](#)
-+ [9/21 (수)](#)
-+ [9/22 (목)](#)
-+ [9/23 (금)](#)
++ [9/20 (화)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-20%EC%9D%BC-(%ED%99%94))
++ [9/21 (수)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-21%EC%9D%BC-(%EC%88%98))
++ [9/22 (목)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-22%EC%9D%BC-(%EB%AA%A9))
++ [9/23 (금)](https://github.com/HiAvatar/backend/wiki/9%EC%9B%94-23%EC%9D%BC-(%EA%B8%88))
 
 <br>
 
