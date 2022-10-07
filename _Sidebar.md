@@ -32,4 +32,5 @@
 <br>
 
 ## 3️⃣ &nbsp; 기타사항
++ [오류해결 일지](https://github.com/HiAvatar/backend/wiki/%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0)
 + [팀 컨벤션](#)
