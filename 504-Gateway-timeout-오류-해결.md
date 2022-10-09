@@ -1,6 +1,6 @@
-## ### 개요
+## 개요
 
-### 해결 과정
+## 해결 과정
 
 flask 서버와의 통신 중에 발생하는 timeout 오류과 관련된 코드를 작성했습니다.
 ```java
@@ -30,10 +30,15 @@ factory.setReadTimeout(1000 * 60 * 5);
 
 <img width="329" alt="image" src="https://user-images.githubusercontent.com/56334513/194745996-4dba6aaf-d33d-4a99-9a15-d74a2569a13c.png">
 
-여러 요청이 발생한다면?
+<br><br>
+
+### 하지만 여러 요청이 발생한다면?
+
 <img width="228" alt="image" src="https://user-images.githubusercontent.com/56334513/194746178-04ff0d6a-90d3-4a9c-b5e0-1bed022ae9e9.png">
 
-최초의 요청은 성공하고 나머지 두 요청은 모두 실패
+<br><br>
+
+최초의 요청은 성공하고 나머지 두 요청은 모두 실패 <br>
 <img width="207" alt="image" src="https://user-images.githubusercontent.com/56334513/194746308-24673223-0fc6-4de1-8b4b-4e23419a836c.png">
 
 
@@ -42,7 +47,7 @@ flask server log
 
 파이썬 코드에서 temp.jpeg에 이미지를 입히고 영상에 추가하게 되는데, 첫 번째 요청에서 생성되면서 삭제시킴 -> 두 번째 요청부터 temp.jpeg가 삭제된 것으로 간주하면서 Failed를 보냄.
 
-temp.jpeg가 아닌 uuid와 결합된 temp.jpeg로 바꾼다면?
+### temp.jpeg가 아닌 uuid와 결합된 temp.jpeg로 바꾼다면?
 ```python
 temp_image = 'temp_' + uuid.uuid4().hex[:8] + '.jpeg'
 ```
@@ -50,7 +55,8 @@ temp_image = 'temp_' + uuid.uuid4().hex[:8] + '.jpeg'
 파이썬 디렉토리와 다음과 같이 요청 당 파일이 생성됨
 <img width="166" alt="image" src="https://user-images.githubusercontent.com/56334513/194746646-3272151c-fabd-4f0e-a43f-5954078787ef.png">
 
-3가지 요청 모두 성공! 하지만 3가지 요청에 대해 모두 순차적으로 반환될 뿐만 아니라, 1초 차이로 각각 응답이 날라옴.
+### 3가지 요청 모두 성공!
+**하지만 3가지 요청에 대해 모두 순차적으로 반환될 뿐만 아니라, 1초 차이로 각각 응답이 날라옴.**
 
 기대사항: 첫 번째 요청 처리 -> 응답 -> 두 번째 요청 처리 -> 응답 -> 세번 째 요청 처리 -> 응답 <br>
 결과: 첫 번째 요청 처리, 두 번째 요청 처리, 세 번째 요청 처리 -> (세 번째 요청 처리까지 기다림) -> 첫 번째 요청에 대한 응답 -> 두 번째 요청에 대한 응답 -> 세 번째 요청에 대한 응답
